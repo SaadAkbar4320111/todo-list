@@ -1,0 +1,181 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0d337e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+
+h1 {
+   margin-bottom: 20px;
+  font-size: 2.2rem;       /* bigger text */
+  font-weight: bold;       /* strong font */
+  color: #2c3e50;          /* dark elegant color */
+  text-transform: uppercase; /* all caps */
+  letter-spacing: 2px;     /* spacing between letters */
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2); /* soft shadow */
+  font-family: 'Poppins', Arial, sans-serif; /* modern font */
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+input:hover {
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.5);
+}
+
+input:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 8px rgba(33, 150, 243, 0.6);
+}
+
+button {
+  margin-left: 10px;
+  padding: 10px 15px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth animations */
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #45a049;
+  transform: scale(1.05);   /* slightly bigger */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* glowing effect */
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Each todo item */
+li {
+  background: #ffffff;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* Add soft shadow */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+  /* Smooth animation for hover */
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+li:hover {
+  transform: translateY(-3px); /* slight lift */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background: #2479aa; /* light green background */
+}
+
+/* Text styling */
+li span {
+  font-size: 1rem;
+  color: #333;
+  flex: 1;
+  text-align: left;
+  transition: color 0.3s ease;
+}
+
+/* Hover text color change */
+li:hover span {
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+/* Optional: strike-through for completed tasks */
+li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+
+
+/* Delete button hover */
+.delete-btn {
+  background: #f44336;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+  transform: scale(1.1) rotate(-3deg); /* playful tilt */
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+}
+
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-container input {
+  flex: 1; /* take remaining space */
+}
+
+.input-container button {
+  margin-left: 10px;
+}
+
+
+.clearAll-btn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #ff5252; /* strong red */
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+
+  /* Center button inside container */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+  /* Smooth animation */
+  transition: all 0.3s ease;
+}
+
+.clearAll-btn:hover {
+  background: #e53935; /* darker red */
+  transform: scale(1.07); /* slight zoom */
+  box-shadow: 0 5px 12px rgba(255, 82, 82, 0.4); /* glowing red shadow */
+}
+
+.clearAll-btn:active {
+  transform: scale(0.95); /* press effect */
+}
